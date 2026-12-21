@@ -2,9 +2,11 @@ name: Publish approved blog posts
 
 # 1時間ごとに、スプレッドシートの「公開OK」の記事を確認して公開する。
 # 手動でも実行できる（GitHubの Actions 画面 → Run workflow）。
+# 2026-12-21: ブログを非公開にしたため、毎時の自動公開は停止中（scheduleをコメントアウト）。
+# 再開するときは、下の3行のコメントを外す。
 on:
-  schedule:
-    - cron: '17 * * * *'
+  # schedule:
+  #   - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
